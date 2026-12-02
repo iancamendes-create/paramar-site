@@ -17,7 +17,7 @@
       category: 'Gins',
       volume: '700ml',
       price: 86.90,
-      description: 'Notas tropicais e frescor de ilha num gin que carrega a Baía de Todos os Santos em cada dose.',
+      description: 'Notas tropicais e frescor de ilha num gin que carrega a Baía de Todos-os-Santos em cada dose.',
       img: 'paramana-isle-garrafa.jpg',
       imgHover: 'paramana-isle-drink.jpg'
     },
