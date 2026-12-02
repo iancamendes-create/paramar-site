@@ -1,0 +1,101 @@
+/* Ajustes da landing page sobre o style.css do site */
+
+.lp-header-cta {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.lp-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.lp-card-footer { justify-content: stretch; }
+.lp-card-footer .btn { width: 100%; text-align: center; }
+
+/* ===== VENDEDORES ===== */
+.lp-vendedores {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+.lp-vendedores .section__title { color: var(--color-white); }
+.lp-vendedores .section__eyebrow { color: #9cc7f0; }
+
+.lp-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: -1rem 0 2rem;
+  padding: 0.6rem 0.9rem;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 2px;
+  font-size: 0.95rem;
+}
+.lp-choice__clear {
+  background: transparent;
+  border: none;
+  color: var(--color-white);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.7;
+}
+.lp-choice__clear:hover { opacity: 1; }
+
+.lp-seller-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 320px));
+  gap: 1.5rem;
+}
+.lp-seller {
+  background: var(--color-cream);
+  color: var(--color-text);
+  border-radius: 2px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lp-seller__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.lp-seller__name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 0.3rem;
+}
+.lp-seller__phone {
+  margin: 0 0 1.4rem;
+  opacity: 0.8;
+  letter-spacing: 0.02em;
+}
+.lp-seller__btn { width: 100%; text-align: center; }
+
+@media (max-width: 640px) {
+  .lp-seller-grid { grid-template-columns: 1fr; }
+  .lp-hero-actions .btn { width: 100%; text-align: center; }
+}
+
+/* Botão do destaque do Negroni: claro sobre o fundo azul */
+.negroni-feature .btn--primary {
+  background: var(--color-cream);
+  color: var(--color-navy);
+}
+.negroni-feature .btn--primary:hover { background: var(--color-white); }

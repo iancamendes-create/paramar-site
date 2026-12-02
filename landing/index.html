@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paramar. Sabor da Bahia, Escolhido a Dedo</title>
+<meta name="description" content="Paramana, Maria Guarda e Saints' Bay: bebidas com raiz baiana. Escolha a sua garrafa e compre direto com um vendedor Paramar pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css?v=11">
+<link rel="stylesheet" href="landing.css?v=2">
+</head>
+<body>
+
+<!-- GATE DE IDADE -->
+<div id="age-gate" class="age-gate">
+  <div class="age-gate__bg" style="background-image:url('../assets/images/faixa-etaria.jpg')"></div>
+  <div class="age-gate__overlay"></div>
+  <div class="age-gate__card">
+    <img src="../assets/images/logo-paramar-light.png" alt="Paramar" class="age-gate__logo">
+    <h1 class="age-gate__headline">Antes de entrarmos em detalhes,<br>uma pergunta simples.</h1>
+    <p class="age-gate__body">Em que ano você nasceu?</p>
+    <form id="age-gate-form" class="age-gate__form" autocomplete="off" novalidate>
+      <input type="text" id="birth-year" name="birth-year" placeholder="AAAA" inputmode="numeric" maxlength="4" autocomplete="off">
+      <button type="submit" class="btn btn--primary">Entrar</button>
+    </form>
+    <p id="age-gate-error" class="age-gate__error" hidden>Voltamos a te receber assim que a idade chegar. Até lá, obrigado pela visita.</p>
+    <p class="age-gate__footnote">Ao confirmar, você declara ter 18 anos ou mais. Aqui dentro, tudo foi feito para ser apreciado com calma.</p>
+  </div>
+</div>
+
+<!-- SITE -->
+<div id="site" class="site" hidden>
+
+  <header class="header" id="topo">
+    <div class="header__inner">
+      <a href="#topo" class="header__logo">
+        <img src="../assets/images/logo-paramar-light.png" alt="Paramar">
+      </a>
+      <nav class="header__nav" id="header-nav">
+        <a href="#marcas">Marcas</a>
+        <a href="#produtos">Bebidas</a>
+        <a href="#receitas">Receitas</a>
+        <a href="#vendedores">Vendedores</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#vendedores" class="cart-toggle lp-header-cta">Comprar</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MODAL DE PRODUTO -->
+  <div id="product-modal-overlay" class="product-modal-overlay" hidden></div>
+  <div id="product-modal" class="product-modal" hidden role="dialog" aria-modal="true" aria-label="Detalhes da bebida">
+    <button type="button" id="product-modal-close" class="product-modal__close" aria-label="Fechar">&times;</button>
+    <div class="product-modal__media">
+      <span id="product-modal-badge" class="product-card__badge" hidden></span>
+      <img id="product-modal-img" class="product-modal__img" src="" alt="">
+    </div>
+    <div class="product-modal__info">
+      <p class="product-modal__category" id="product-modal-category"></p>
+      <h2 id="product-modal-name"></h2>
+      <p class="product-modal__volume" id="product-modal-volume"></p>
+      <p class="product-modal__desc" id="product-modal-desc"></p>
+      <div class="product-modal__footer">
+        <button type="button" class="btn btn--primary" id="product-modal-buy">Quero essa garrafa</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <video class="hero__video" autoplay muted loop playsinline poster="../assets/images/faixa-etaria.jpg">
+      <source src="../assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+    <button type="button" id="hero-sound-toggle" class="hero__sound-toggle" aria-label="Ativar som do vídeo">🔇 Ativar som</button>
+    <div class="hero__content">
+      <h1 class="hero__headline">Bebida boa não é sobre pressa.</h1>
+      <p class="hero__lead">A Paramar nasce na Bahia e leva a Baía de Todos-os-Santos pro seu copo.</p>
+      <p class="hero__subheadline">Cada rótulo escolhido a dedo, sofisticado sem perder a raiz.</p>
+      <p class="hero__invite">Escolha a sua garrafa e fale direto com a gente.</p>
+      <div class="lp-hero-actions">
+        <a href="#vendedores" class="btn btn--primary">Falar com um vendedor</a>
+        <a href="#produtos" class="btn btn--outline">Ver as bebidas</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="negroni-feature">
+    <div class="negroni-feature__inner">
+      <img class="negroni-feature__img" src="../assets/images/produtos/paramana-negroni-garrafa.jpg" alt="Paramana Negroni" loading="lazy">
+      <div class="negroni-feature__text">
+        <span class="section__eyebrow">Mais vendido</span>
+        <h2>Paramana Negroni</h2>
+        <p>O clássico italiano engarrafado com a assinatura Paramana. O drink que a Bahia mais pede, pronto pra servir com gelo grande e twist de laranja.</p>
+        <button type="button" class="btn btn--primary" data-want-product="paramana-negroni">Quero o Negroni</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="marcas" class="section section--marcas">
+    <div class="section__inner">
+      <p class="section__eyebrow">O portfólio</p>
+      <h2 class="section__title">Marcas escolhidas a dedo</h2>
+      <p class="section__lead">Três casas, uma raiz baiana, sofisticação que se sente no primeiro gole.</p>
+      <div class="brand-grid">
+        <article class="brand-card">
+          <img class="brand-card__img" src="../assets/images/produtos/paramana-london-garrafa.jpg" alt="Paramana" loading="lazy">
+          <div class="brand-card__body">
+            <h3>Paramana</h3>
+            <p>Nasceu na Baía de Todos-os-Santos, batizada com o nome de uma praia escondida na Ilha dos Frades. Paramana é o gin que carrega o voo do guará-vermelho e o gosto do fim de tarde baiano. Seco, cítrico, herbal, feito para durar até o último raio de sol e o próximo brinde.</p>
+          </div>
+        </article>
+        <article class="brand-card">
+          <img class="brand-card__img" src="../assets/images/produtos/maria-guarda-classica-garrafa.jpg" alt="Maria Guarda" loading="lazy">
+          <div class="brand-card__body">
+            <h3>Maria Guarda</h3>
+            <p>A cachaça que guarda tradição e reinventa o clássico. Tem duas faces: a Clássica, leve e transparente, ideal para caipirinhas de verão; e a Amburana, dourada e encorpada, com notas quentes de madeira que pedem copo baixo, gelo grande e conversa longa.</p>
+          </div>
+        </article>
+        <article class="brand-card">
+          <img class="brand-card__img" src="../assets/images/produtos/saints-bay-original-novo.jpg" alt="Saints' Bay" loading="lazy">
+          <div class="brand-card__body">
+            <h3>Saints' Bay</h3>
+            <p>Saints' Bay é vodka com bússola. Pura, direta e leve, feita para quem gosta de um drink que combina com maré alta e com a brisa do fim de tarde na baía.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="section section--produtos">
+    <div class="section__inner">
+      <p class="section__eyebrow">A seleção</p>
+      <h2 class="section__title">Nossas bebidas</h2>
+      <p class="section__lead">Do rótulo autoral ao clássico da casa. Escolheu a sua? Um vendedor Paramar leva até você.</p>
+      <div class="product-grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <section id="receitas" class="section section--receitas">
+    <div class="section__inner">
+      <p class="section__eyebrow">Na taça</p>
+      <h2 class="section__title">Descubra sua próxima taça</h2>
+      <p class="section__lead">Cada receita foi pensada para revelar o melhor de um rótulo, a proporção certa, o gelo certo, o momento certo.</p>
+      <div class="recipe-grid">
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/paramana-gin-tonica.jpg" alt="Paramana Gin Tônica" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Paramana Gin Tônica</h3>
+            <p class="recipe-card__meta">Gin Paramana London</p>
+            <p>50ml gin, 150ml tônica, gelo, rodela de limão e alecrim. Taça cheia de gelo, gin, tônica lenta, um mexer suave.</p>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/red-berries-tonica.jpg" alt="Red Berries Tônica" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Red Berries Tônica</h3>
+            <p class="recipe-card__meta">Paramana Isle Frutas Vermelhas</p>
+            <p>50ml gin, 150ml tônica, morango, framboesa e amora. Macerar as frutas, gelo, gin e completar com tônica.</p>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/caipirinha-maria-guarda.jpg" alt="Caipirinha Maria Guarda" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Caipirinha Maria Guarda</h3>
+            <p class="recipe-card__meta">Maria Guarda Clássica</p>
+            <p>50ml cachaça, 1 limão, 20ml xarope de açúcar e gelo. O clássico de verão, no ponto.</p>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/maria-old-fashioned.jpg" alt="Maria Old Fashioned" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Maria Old Fashioned</h3>
+            <p class="recipe-card__meta">Maria Guarda Amburana</p>
+            <p>50ml Amburana, 10ml xarope, 2 dashes de Angostura, gelo grande e casca de laranja.</p>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/saints-bay-caipirinha.jpg" alt="Saints' Bay Caipirinha" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Saints' Bay Caipirinha</h3>
+            <p class="recipe-card__meta">Vodka Saints' Bay</p>
+            <p>50ml vodka, limão, 20ml xarope de açúcar e gelo. Leveza com caráter de maré alta.</p>
+          </div>
+        </article>
+        <article class="recipe-card">
+          <img class="recipe-card__img" src="../assets/images/receitas/negroni-classico.jpg" alt="Negroni Clássico" loading="lazy">
+          <div class="recipe-card__body">
+            <h3>Negroni Clássico</h3>
+            <p class="recipe-card__meta">Paramana Negroni</p>
+            <p>30ml gin, 30ml Campari, 30ml vermute tinto, gelo grande e twist de laranja.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="vendedores" class="section lp-vendedores">
+    <div class="section__inner">
+      <p class="section__eyebrow">Compre com a gente</p>
+      <h2 class="section__title">Fale com um vendedor</h2>
+      <p class="section__lead">Escolha quem vai te atender e chame no WhatsApp. A gente tira suas dúvidas, combina a entrega e separa a sua garrafa.</p>
+      <p class="lp-choice" id="lp-choice" hidden>
+        Você escolheu: <strong id="lp-choice-name"></strong>
+        <button type="button" class="lp-choice__clear" id="lp-choice-clear" aria-label="Limpar escolha">&times;</button>
+      </p>
+      <div class="lp-seller-grid" id="lp-seller-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__brand">PARAMAR, bebidas com raiz baiana, escolhidas a dedo.</p>
+    <p class="footer__legal">Aprecie com moderação. Venda proibida para menores de 18 anos.</p>
+    <p class="footer__copy">© 2026 Paramar Comércio de Bebidas Ltda. Todos os direitos reservados.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var KEY = 'paramar_age_verified';
+  var gate = document.getElementById('age-gate');
+  var site = document.getElementById('site');
+  var form = document.getElementById('age-gate-form');
+  var input = document.getElementById('birth-year');
+  var errorMsg = document.getElementById('age-gate-error');
+
+  function unlockSite() {
+    document.body.classList.add('is-unlocked');
+    if (gate) { gate.hidden = true; gate.style.display = 'none'; }
+    if (site) { site.hidden = false; site.removeAttribute('hidden'); }
+  }
+
+  try {
+    if (localStorage.getItem(KEY) === '1') { unlockSite(); return; }
+  } catch (e) {}
+
+  function enter() {
+    var digits = String(input.value || '').replace(/\D/g, '').slice(0, 4);
+    input.value = digits;
+    var year = parseInt(digits, 10);
+    var now = new Date().getFullYear();
+
+    if (digits.length !== 4 || !year || year < 1900 || year > now) {
+      errorMsg.textContent = 'Digite o ano com 4 números, por exemplo 1996.';
+      errorMsg.hidden = false;
+      return;
+    }
+    if (now - year < 18) {
+      form.hidden = true;
+      errorMsg.textContent = 'Voltamos a te receber assim que a idade chegar. Até lá, obrigado pela visita.';
+      errorMsg.hidden = false;
+      return;
+    }
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    unlockSite();
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); e.stopPropagation(); enter(); });
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); enter(); } });
+})();
+</script>
+<script src="landing.js?v=1"></script>
+</body>
+</html>
