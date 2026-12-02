@@ -99,3 +99,6 @@
   aspect-ratio: 2 / 3;
   object-position: center top;
 }
+
+/* Receitas: formato vertical para mostrar o drink inteiro, sem margem */
+.recipe-card__img { aspect-ratio: 4 / 5; }
