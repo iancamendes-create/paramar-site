@@ -93,3 +93,9 @@
   .lp-hero-actions .btn { width: 100%; text-align: center; }
 }
 
+
+/* Marcas: garrafa inteira, sem cortar o gargalo */
+.brand-card__img {
+  aspect-ratio: 2 / 3;
+  object-position: center top;
+}

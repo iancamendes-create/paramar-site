@@ -24,7 +24,8 @@
       category: 'Gins',
       volume: '700ml',
       description: 'Frescor de ilha num dry gin leve e aromático, que carrega a Baía de Todos-os-Santos em cada dose. Pede limão, alecrim e fim de tarde.',
-      img: 'isle-dry-novo.jpg'
+      img: 'isle-dry-novo.jpg',
+      imgHover: 'isle-dry-drink.jpg'
     },
     {
       id: 'paramana-isle-frutas-tropicais',
@@ -32,7 +33,8 @@
       category: 'Gins',
       volume: '700ml',
       description: 'Maracujá, manga, abacaxi e coco num gin solar, com cara de verão baiano. Vai bem com tônica, gelo e uma folha de hortelã.',
-      img: 'isle-frutas-tropicais.jpg'
+      img: 'isle-frutas-tropicais.jpg',
+      imgHover: 'isle-frutas-tropicais-drink.jpg'
     },
     {
       id: 'paramana-isle-frutas-vermelhas',
@@ -40,7 +42,8 @@
       category: 'Gins',
       volume: '700ml',
       description: 'Morango, framboesa e mirtilo num gin vibrante, doce na medida certa para taças que colorem a tarde.',
-      img: 'isle-frutas-vermelhas.jpg'
+      img: 'isle-frutas-vermelhas.jpg',
+      imgHover: 'isle-frutas-vermelhas-drink.jpg'
     },
     {
       id: 'saints-bay-original',
@@ -48,7 +51,8 @@
       category: 'Vodkas',
       volume: '980ml',
       description: 'Pura e direta, com leveza que combina com maré alta. Rótulo novo, com a Baía de Todos-os-Santos ao entardecer.',
-      img: 'saints-bay-original-novo.jpg'
+      img: 'saints-bay-original-novo.jpg',
+      imgHover: 'saints-bay-original-drink.jpg'
     },
     {
       id: 'maria-guarda-classica',
