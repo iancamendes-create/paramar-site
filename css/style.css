@@ -848,3 +848,10 @@ body.modal-open {
   .product-modal { width: 100vw; max-height: 100vh; height: 100vh; border-radius: 0; top: 0; left: 0; transform: none; }
   .sobre-diretor { flex-direction: column; text-align: center; }
 }
+
+/* Botão do destaque do Negroni: claro sobre o fundo azul */
+.negroni-feature .btn--primary {
+  background: var(--color-cream);
+  color: var(--color-navy);
+}
+.negroni-feature .btn--primary:hover { background: var(--color-white); }

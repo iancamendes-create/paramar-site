@@ -2,8 +2,8 @@
   // ===== VENDEDORES =====
   // phone: só números, com 55 + DDD.
   const SELLERS = [
-    { name: 'Rebeca Araújo', phone: '557192595446', display: '(71) 9259-5446' },
-    { name: 'Adielson Aquino', phone: '557181092272', display: '(71) 8109-2272' }
+    { name: 'Rebeca Araújo', phone: '5571992595446', display: '(71) 99259-5446' },
+    { name: 'Adielson Aquino', phone: '5571981092272', display: '(71) 98109-2272' }
   ];
 
   // ===== BEBIDAS DA LANDING (sem preço) =====
